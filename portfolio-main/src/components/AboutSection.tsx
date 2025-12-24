@@ -3,20 +3,10 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { motion } from "framer-motion";
-import { useToast } from "@/hooks/use-toast";
-import {
-  FileText,
-  Briefcase,
-  GraduationCap,
-  Award,
-  Download,
-} from "lucide-react";
-import LazyImage from "./LazyImage";
-import { Links } from "@/data/links";
+import { FileText, Briefcase, GraduationCap } from "lucide-react";
 
 const AboutSection = () => {
-  const resumeUrl = Links.resume;
-  const { toast } = useToast();
+  
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -39,12 +29,7 @@ const AboutSection = () => {
     },
   };
 
-  const handledownload = () => {
-    toast({
-      title: "Downloading Resume",
-      description: "Your download will start shortly.",
-    });
-  };
+  
 
   return (
     <section id="about" className="py-14 relative bg-background">
@@ -111,7 +96,7 @@ const AboutSection = () => {
                         Vishwothama Nagar, Bantakal, Karnataka
                       </p>
                       <p className="text-sm text-muted-foreground">
-                        2021 - Present
+                        2021 - 2025
                       </p>
                       <p className="text-sm text-muted-foreground">
                         {/* Dean's List (2023) */}
@@ -151,16 +136,16 @@ const AboutSection = () => {
                           backend development and Automation Intern
                         </p>
                         <p className="text-sm text-muted-foreground">
-                          May 2024 - May 2025
+                          March 2024 - March 2025
                         </p>
                       </div>
                       <div>
-                        <p className="font-medium">Quantum Learnings</p>
+                        <p className="font-medium">Zidio Development</p>
                         <p className="text-sm text-muted-foreground">
-                            Web development Intern
+                            Data Analytics & Data Science Intern
                         </p>
                         <p className="text-sm text-muted-foreground">
-                          Nov 2024 - Apr 2025
+                          April 2025 - July 2025
                         </p>
                       </div>
                     </div>
@@ -224,18 +209,7 @@ const AboutSection = () => {
               </Badge> */}
             </motion.div>
 
-            <motion.div
-              variants={itemVariants}
-              whileHover={{ scale: 1.03 }}
-              whileTap={{ scale: 0.98 }}
-            >
-              <Button className="gap-2" asChild onClick={handledownload}>
-                <a href={resumeUrl} download="Shashank_Poojary_CV.pdf">
-                  <Download className="w-4 h-4" />
-                  Download Resume
-                </a>
-              </Button>
-            </motion.div>
+            
           </motion.div>
         </div>
       </div>

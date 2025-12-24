@@ -243,6 +243,8 @@ const HeroSection = () => {
                   <span className="text-purple-600">focuses</span>
                   <span className="text-gray-500">:</span>{" "}
                   <span className="text-orange-500">[</span>
+                  <span className="text-green-600">'Web Developer'</span>
+                  <span className="text-gray-500">,</span>{" "}
                   <span className="text-green-600">'ML Engineer'</span>
                   <span className="text-gray-500">,</span>{" "}
                   <span className="text-green-600">'Data science'</span>

@@ -35,18 +35,18 @@ export const projects: Project[] = [
     },
   },
   {
-    id: 3,
-    title: "Medical ChatBot",
+   id: 7,
+    title: "AI-Powered Medical Chatbot with RAG",
     description: "An AI-powered medical chatbot using RAG (Retrieval-Augmented Generation) with Pinecone vector database and Google Gemini, helping users get accurate medical information through natural language queries.",
-    image: "/imgs/Medical-ChatBot.png",
-    tags: ["Python", "Flask", "Gemini API", "Pinecone", "LangChain", "RAG", "NLP"],
+    image: "/imgs/MediBot.png",
+    tags: ["Python", "Flask", "Gemini API", "Pinecone", "LangChain", "RAG"],
     links: {
       github: "https://github.com/shashankP05/Medical-ChatBot",
       live: ""
     },
   },
    {
-    id: 4,
+    id: 3,
     title: "Financial Document QA with Agentic RAG",
       description: "A financial document question-answering system using RAG and LLaMA models, enabling efficient retrieval and response generation.",
       image: "/imgs/fin.png",
@@ -57,7 +57,7 @@ export const projects: Project[] = [
     },
   },
   {
-     id: 5,
+     id: 4,
     title: "Drowsiness Detection",
     description: "A project focused on detecting drowsiness in drivers using computer vision techniques.",
     image: "/imgs/drow.png",
@@ -68,7 +68,7 @@ export const projects: Project[] = [
     },
   },
   {
-    id: 6,
+    id: 5,
     title: "Budget Tracker",
       description: "A comprehensive budget tracking application built with React for managing personal finances.",
       image: "/imgs/buget.png",
@@ -79,15 +79,15 @@ export const projects: Project[] = [
     },
   },
   {
-    id: 7,
+    id: 6,
     title: "Time Series Forecaasting",
     description: "A comprehensive time series forecasting project comparing ARIMA, SARIMA, Prophet, and LSTM models for stock price prediction.",
-    image: "/imgs/NET.png",
+    image: "/imgs/timeseries.png",
     tags: ["Facebook Prophet", "LSTM", "ARIMA","SARIMA"],
     links: {
       github: "https://github.com/shashankP05/Time-Series-Forecasting",
       live: ""
     },
   },
- 
+  
 ];

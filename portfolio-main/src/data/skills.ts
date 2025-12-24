@@ -27,7 +27,7 @@ export const skillCategories: SkillCategory[] = [
   {
     name: "Databases",
     icon: Database,
-    skills: [ "MySQL", "Firebase", "PostgreSQL", "Pinecone", "MongoDB"],
+    skills: [ "MySQL", "Firebase", "PostgreSQL"],
   },
   {
     name: "Tools & Technologies",
